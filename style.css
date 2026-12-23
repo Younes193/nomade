@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101318;
+    color: white;
+}
+
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 30vh;
+    height: 100vh;
+    background: #101318;
+    padding: 30px 20px;
+    border-right: 1px solid transparent;
+}
+
+.sidebar h2 {
+    color: #e69a55;
+    margin-bottom: 25px;
+}
+
+.sidebar a {
+    display: block;
+    text-decoration: none;
+    color: #b8bdc7;
+    padding: 15px;
+    margin-bottom: 8px;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background-color:#A020F0;
+    color: #ffffff;
+}
+
+.logo {
+    position: left;
+    top: 15px;
+    left:  25px;
+    width: 85px;
+    height: auto;
+    z-index: 1000;
+    margin-bottom: 10%;
+
+
+}
+.chatbot {
+    background: #191923;
+    margin-left: 100vh; 
+    width: 70vh;
+    height: 29vh;
+    color: white;
+    padding: 10px;
+    border: 1px solid #A020F0;
+    border-radius: 15px;
+}
+
+.questions button {
+    background: #A020F0;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.navbar {
+    display: flex;
+    align-items: center;
+    
+
+}
+
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 30px;
+}
+
+.profile {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #A020F0;
+}
+
+.search-box {
+    display: flex;
+    margin-left: 70vh; ;
+    align-items: center;
+    border: 2px solid #A020F0;
+    border-radius: 25px;
+    padding: 5px 12px;
+}
+
+.search-box input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    padding: 5px;
+}
+.search-box button {
+    background: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 20px;
+}
+h1{
+    color: #ffffff;
+}
+hr{
+    color: transparent;
+}
+
+.social-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.github,
+.instagram {
+    background: #191923;
+    
+    width: 70vh;
+    height: 66vh;
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.github {
+    border: 1px solid #A020F0;
+    margin-left: 35vh; ;
+    margin-bottom: 15px;
+}
+
+.instagram {
+    border: 1px solid #E1306C;
+}
+
+@media (max-width: 800px) {
+    .social-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .github,
+    .instagram {
+        width: 90%;
+    }
+}
+

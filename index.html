@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nomade</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+        
+<div class="navbar">
+
+    <div class="search-box">
+        <input type="text" placeholder="Rechercher...">
+        <button>🔍</button>
+    </div>
+<h1>🔔</h1>
+    <img src="./src/profile.jpg" class="profile">
+
+</div>
+
+   
+
+    <nav class="sidebar">
+         <img src="./src/logo.png" alt="Logo" class="logo">
+    <a href="#">🏠︎ Accueil</a>
+    <a href="#">📈 Statistiques</a>
+    <a href="#">👤 Profil</a>
+    <a href="#">🌣 Paramètres</a>
+    <a href="#">🎯 Projets</a>
+    <a href="#">MT </a>
+</nav>
+
+<div class="social-container">
+
+    <div class="github">
+    <h2>🐙 Mon GitHub</h2>
+
+    <div id="github-info">
+        Chargement du profil...
+    </div>
+
+    <h3>Mes derniers projets</h3>
+    <div id="github-repos"></div>
+</div>
+
+    <div class="instagram">
+        <h2>📸 Mon Instagram</h2>
+
+        <iframe
+            src="https://www.instagram.com/nounou_lkl/embed"
+            width="100%"
+            height="500"
+            frameborder="0">
+        </iframe>
+    </div>
+
+</div>
+
+
+
+
+<div class="chatbot">
+    <h2>🤖 Mon assistant</h2>
+
+    <div id="messages">
+        <p>Bonjour ! Choisis une question.</p>
+    </div>
+
+    <div class="questions">
+        <button onclick="repondre(0)">Qui suis-je ?</button>
+        <button onclick="repondre(1)">Mes projets</button>
+        <button onclick="repondre(2)">À quoi sert ce projet ?</button>
+        <button onclick="repondre(3)">Mes compétences</button>
+    </div>
+</div>
+
+
+
+<script src="script.js"></script>
+
+    
+</body>
+</html>
