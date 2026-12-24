@@ -53,7 +53,7 @@ body {
 }
 .chatbot {
     background: #191923;
-    margin-left: 47vh; 
+    margin-left: 40vh; 
     width: 70vh;
     height: 29vh;
     color: white;
@@ -136,7 +136,6 @@ hr{
 .github,
 .instagram {
     background: #191923;
-    
     width: 70vh;
     height: 66vh;
     color: white;
@@ -148,8 +147,8 @@ hr{
 
 .github {
     border: 1px solid #A020F0;
-    margin-left: 35vh; ;
     margin-bottom: 15px;
+
 }
 
 .instagram {
@@ -165,24 +164,9 @@ hr{
     .github,
     .instagram {
         width: 100%;
+        margin-left: 80vh;
+        
+        
     }
 }
 
-@media (max-width: 800px) {
-
-    body {
-        padding: 15px;
-    }
-
-    .portfolio {
-        grid-template-columns: 1fr;
-        max-width: 500px;
-    }
-
-    .instagram {
-        min-height: 550px;
-    }
-
-    .github {
-        min-height: 500px;
-    }}
