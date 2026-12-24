@@ -50,11 +50,10 @@ body {
     z-index: 1000;
     margin-bottom: 10%;
 
-
 }
 .chatbot {
     background: #191923;
-    margin-left: 100vh; 
+    margin-left: 47vh; 
     width: 70vh;
     height: 29vh;
     color: white;
@@ -64,13 +63,14 @@ body {
 }
 
 .questions button {
-    background: #A020F0;
+    background: transparent;
     color: white;
     border: none;
     padding: 10px;
     margin: 5px;
     border-radius: 8px;
     cursor: pointer;
+    border: #A020F0;
 }
 .navbar {
     display: flex;
@@ -153,7 +153,7 @@ hr{
 }
 
 .instagram {
-    border: 1px solid #E1306C;
+    border: 1px solid #A020F0;
 }
 
 @media (max-width: 800px) {
@@ -164,7 +164,25 @@ hr{
 
     .github,
     .instagram {
-        width: 90%;
+        width: 100%;
     }
 }
 
+@media (max-width: 800px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .portfolio {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+    }
+
+    .instagram {
+        min-height: 550px;
+    }
+
+    .github {
+        min-height: 500px;
+    }}

@@ -1,0 +1,80 @@
+*{
+   
+    margin: 0%;
+}
+body{
+     width: 100%;
+    height: 100%;
+    background-image: url("../css/art.jpg");
+}
+
+
+.navbar {
+    display: flex;
+    align-items: center;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    
+
+}
+  .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 30px;
+}
+.logo {
+    position: left;
+    top: 15px;
+    left:  25px;
+    width: 85px;
+    height: auto;
+    
+    
+
+}
+
+
+
+.profile {
+    margin-left: 20%;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #A020F0;
+}
+
+.navbar h1{
+    position: left;
+    top: 15px;
+    left:  25px;
+    width: 85px;
+    color: aliceblue;
+}
+.sidebar {
+    margin-left: 15%;
+    display: flex;
+    align-items: right;
+    justify-content: space-between;
+    padding: 5px 60px;
+    background: transparent;
+    border-radius: 12px;
+}
+
+.logo {
+    width: 100px;
+}
+
+.sidebar a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 10px 19px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    color: #A020F0;
+}
