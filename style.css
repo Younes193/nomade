@@ -53,13 +53,14 @@ body {
 }
 .chatbot {
     background: #191923;
-    margin-left: 40vh; 
+    margin-left: 45vh; 
     width: 70vh;
     height: 29vh;
     color: white;
     padding: 10px;
     border: 1px solid #A020F0;
     border-radius: 15px;
+    
 }
 
 .questions button {
@@ -97,7 +98,7 @@ body {
 
 .search-box {
     display: flex;
-    margin-left: 70vh; ;
+    margin-left: 70vh; 
     align-items: center;
     border: 2px solid #A020F0;
     border-radius: 25px;
@@ -148,6 +149,7 @@ hr{
 .github {
     border: 1px solid #A020F0;
     margin-bottom: 15px;
+    margin-left: 30vh; 
 
 }
 
